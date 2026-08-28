@@ -3509,3 +3509,22 @@ a {
     font-size: 13px;
   }
 }
+/* ========================================
+   MOBILE NAVBAR — BOOK APPOINTMENT FIX
+======================================== */
+
+@media (max-width: 768px) {
+  .nav-book {
+    padding: 10px 14px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-book {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+}
